@@ -99,13 +99,14 @@
   color: #ffffff;
   font-family: var(--font-secondary);
   font-size: 16px;
+  line-height: 20px;
   font-weight: 400;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
 .booking-form__time input:checked + span {
-  background: var(--color-text);
+  background: #000000;
 }
 
 .booking-form__time input:focus-visible + span {
@@ -171,20 +172,23 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 48px;
-  padding: 16px;
+  min-height: 44px;
+  padding: 12px 16px;
   border: 0;
   border-radius: 8px;
   background: #427aa1;
   color: #ffffff;
   font-family: var(--font-primary);
   font-size: 16px;
+  line-height: 20px;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-decoration: none;
   text-transform: uppercase;
   cursor: pointer;
 }
+.booking-form__button:hover,
+.booking-form__button:active { background: #000000; }
 
 @media (min-width: 768px) {
   .booking-form {

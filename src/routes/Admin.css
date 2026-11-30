@@ -1,0 +1,527 @@
+.admin-page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  padding: 56px clamp(24px, 5.55vw, 80px);
+}
+
+.admin-page--detail {
+  padding: 0 50px;
+}
+
+.admin-page__title,
+.admin-overview__title,
+.admin-detail h1,
+.admin-detail p {
+  margin: 0;
+}
+
+.admin-page__title,
+.admin-detail h1 {
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 400;
+}
+
+.admin-overview {
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--color-surface-blue);
+}
+
+.admin-overview__title {
+  padding: 32px 32px 0;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+}
+
+.admin-date-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  padding: 32px;
+}
+
+.admin-date-group {
+  display: contents;
+}
+
+.admin-date-button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 160px;
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-accent);
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.admin-date-button--open {
+  background: var(--color-text);
+}
+
+.admin-date-button__label {
+  font-family: var(--font-secondary);
+  font-size: clamp(0.8rem, 1.4vw, 1.25rem);
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+
+.admin-date-button__count {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.admin-date-button__chevron {
+  width: 14px;
+  height: 14px;
+  margin: 4px 0 0 3px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+
+.admin-date-button--open .admin-date-button__chevron {
+  transform: translateY(5px) rotate(225deg);
+}
+
+.admin-booking-cards {
+  display: none;
+}
+
+.admin-bookings-table-wrap {
+  overflow-x: auto;
+  width: 100%;
+  padding: 16px 0;
+}
+
+.admin-bookings-table {
+  display: block;
+  width: 100%;
+  min-width: 880px;
+}
+
+.admin-bookings-table thead,
+.admin-bookings-table tbody {
+  display: block;
+  width: 100%;
+}
+
+.admin-bookings-table tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.admin-bookings-table tr {
+  display: grid;
+  grid-template-columns: 120px 120px 117px 195px 120px;
+  column-gap: clamp(16px, calc(25% - 168px), 142px);
+  justify-content: start;
+  width: 100%;
+}
+
+.admin-bookings-table th,
+.admin-bookings-table td {
+  min-width: 0;
+  padding: 0;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.admin-bookings-table thead tr {
+  min-height: 44px;
+  align-items: center;
+  padding: 12px 16px;
+  background: var(--color-text);
+}
+
+.admin-bookings-table th {
+  background: transparent;
+  color: #ffffff;
+  font-family: var(--font-secondary);
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.admin-bookings-table tbody tr {
+  min-height: 57px;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid var(--color-text);
+}
+
+.admin-bookings-table td {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.admin-bookings-table__email {
+  overflow-wrap: anywhere;
+}
+
+.admin-bookings-table__action,
+.admin-booking-card__action {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.admin-bookings-table__action {
+  white-space: nowrap;
+  color: var(--color-text);
+  text-decoration: underline;
+}
+
+.admin-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  min-height: 574px;
+  padding: 56px 0;
+}
+
+.admin-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-accent);
+  color: #ffffff;
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 20px;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.admin-button--secondary {
+  background: var(--color-text);
+}
+
+.admin-detail__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-detail__heading p {
+  font-family: var(--font-secondary);
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  line-height: 30px;
+}
+
+.admin-detail__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(100%, 358px);
+  margin: 0;
+}
+
+.admin-detail__fields div {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 32px;
+}
+
+.admin-detail__fields dt {
+  font-weight: 500;
+}
+
+.admin-detail__fields dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(100%, 480px);
+}
+
+.admin-edit-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.admin-edit-form input,
+.admin-edit-form select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #b3b3b3;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--color-text);
+  font: inherit;
+}
+
+.admin-detail__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.admin-header .primary-navigation__button {
+  text-decoration: none;
+}
+
+.admin-header__greeting {
+  margin: 0;
+  font-family: var(--font-secondary);
+  font-size: 20px;
+  line-height: normal;
+  letter-spacing: 0.04em;
+}
+
+.site-header--admin .site-logo {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 500;
+}
+
+.site-header.site-header--admin {
+  min-height: calc(119px + env(safe-area-inset-top, 0px));
+}
+
+@media (min-width: 768px) {
+  .site-header.site-header--admin {
+    padding-right: 50px;
+    padding-left: 50px;
+  }
+}
+
+.site--admin main {
+  padding: 32px 0;
+}
+
+.site--admin .site-footer {
+  min-height: 124px;
+  padding: 38px 50px calc(38px + env(safe-area-inset-bottom, 0px));
+}
+
+.site--admin .site-footer__about,
+.site--admin .site-footer__details {
+  display: none;
+}
+
+.site--admin .site-footer > div {
+  min-height: 0;
+}
+
+.site--admin .site-footer__logo {
+  font-weight: 400;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 767px) {
+  .admin-page {
+    gap: 32px;
+    padding: 56px 16px;
+  }
+
+  .admin-page--detail {
+    padding: 0 16px;
+  }
+
+  .admin-page__title,
+  .admin-detail h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .admin-detail h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .admin-overview__title {
+    padding: 16px 16px 0;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .admin-date-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .admin-date-group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  .admin-date-button {
+    min-height: 84px;
+    padding: 16px;
+  }
+
+  .admin-date-button__label {
+    font-size: 16px;
+  }
+
+  .admin-date-button__chevron {
+    position: absolute;
+    top: 26px;
+    right: 18px;
+    margin: 0;
+  }
+
+  .admin-booking-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .admin-booking-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 16px;
+    border-radius: 8px;
+    background: #ffffff;
+  }
+
+  .admin-booking-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .admin-booking-card__id {
+    font-family: var(--font-secondary);
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .admin-booking-card__action {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .admin-booking-card__name,
+  .admin-booking-card__email {
+    margin: 0;
+  }
+
+  .admin-booking-card__name {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .admin-booking-card__email {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .admin-bookings-table-wrap {
+    display: none;
+  }
+
+  .admin-detail {
+    gap: 32px;
+    min-height: 574px;
+    padding: 56px 0;
+  }
+
+  .admin-page--detail .admin-button {
+    width: 100%;
+  }
+
+  .admin-header {
+    gap: 0;
+  }
+
+  .admin-header__greeting {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .site-header.site-header--admin {
+    min-height: calc(119px + env(safe-area-inset-top, 0px));
+  }
+
+  .site-header--admin .admin-header .primary-navigation__button {
+    display: none;
+  }
+
+  .site--admin .site-footer {
+    min-height: 124px;
+    padding: 38px 16px calc(38px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .admin-date-grid {
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .admin-overview__title {
+    padding: 24px 24px 0;
+  }
+
+  .admin-date-button {
+    min-height: 144px;
+    padding: 12px;
+  }
+}
+
+@media (min-width: 768px) {
+  .admin-overview--expanded {
+    border-radius: 8px 8px 16px 16px;
+  }
+}
