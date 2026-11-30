@@ -304,10 +304,10 @@
 
 .admin-header__greeting {
   margin: 0;
-  font-family: var(--font-secondary);
-  font-size: 20px;
-  line-height: normal;
-  letter-spacing: 0.04em;
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
 }
 
 .site-header--admin .site-logo {
@@ -317,13 +317,13 @@
 }
 
 .site-header.site-header--admin {
-  min-height: calc(119px + env(safe-area-inset-top, 0px));
+  min-height: calc(110px + env(safe-area-inset-top, 0px));
 }
 
 @media (min-width: 768px) {
   .site-header.site-header--admin {
-    padding-right: 50px;
-    padding-left: 50px;
+    padding-right: 80px;
+    padding-left: 80px;
   }
 }
 
@@ -486,12 +486,19 @@
   }
 
   .admin-header__greeting {
+    font-family: var(--font-secondary);
     font-size: 14px;
-    line-height: 21px;
+    line-height: normal;
+    letter-spacing: 0.04em;
   }
 
   .site-header.site-header--admin {
     min-height: calc(119px + env(safe-area-inset-top, 0px));
+  }
+
+  .site-header--admin .site-logo {
+    font-weight: 400;
+    line-height: 48px;
   }
 
   .site-header--admin .admin-header .primary-navigation__button {
