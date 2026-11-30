@@ -51,7 +51,7 @@ export function WorkshopDetails() {
             <dd>kl. 10.00–15.00</dd>
           </div>
           <div>
-            <dt>28/11-26</dt>
+            <dt>28/11-2026</dt>
             <dd>kl. 10.00–15.00</dd>
           </div>
         </dl>
